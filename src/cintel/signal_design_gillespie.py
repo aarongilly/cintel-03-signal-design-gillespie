@@ -65,7 +65,7 @@ ARTIFACTS_DIR: Final[Path] = ROOT_DIR / "artifacts"
 # === DECLARE GLOBAL CONSTANTS FOR FILE PATHS ===
 
 DATA_FILE: Final[Path] = DATA_DIR / "system_metrics_case.csv"
-OUTPUT_FILE: Final[Path] = ARTIFACTS_DIR / "signals_case.csv"
+OUTPUT_FILE: Final[Path] = ARTIFACTS_DIR / "signals_gillespie.csv"
 
 
 # === DEFINE THE MAIN FUNCTION ===
@@ -183,7 +183,24 @@ def main() -> None:
     throughput_signal_recipe: pl.Expr = pl.col("requests").alias("throughput")
 
     # ----------------------------------------------------
-    # STEP 2.7: APPLY THE SIGNAL RECIPES TO THE DATAFRAME
+    # STEP 2.7: DEFINE THE LATENCY PER ERROR SIGNAL RECIPE
+    # ----------------------------------------------------
+    # This signal is only meaningful when there are errors.
+    # If errors > 0, then calculate total_latency_ms / errors.
+    # Otherwise, set to 0.0.
+    is_errors_positive: pl.Expr = pl.col("errors") > 0
+    calculated_latency_per_error: pl.Expr = pl.col("total_latency_ms") / pl.col(
+        "errors"
+    )
+    latency_per_error_signal_recipe: pl.Expr = (
+        pl.when(is_errors_positive)
+        .then(calculated_latency_per_error)
+        .otherwise(0.0)
+        .alias("latency_per_error_ms")
+    )
+
+    # ----------------------------------------------------
+    # STEP 2.8: APPLY THE SIGNAL RECIPES TO THE DATAFRAME
     # ----------------------------------------------------
     # Now we use with_columns() to apply all the recipes
     # and create a new DataFrame with the added signal columns.
@@ -192,10 +209,16 @@ def main() -> None:
             error_rate_signal_recipe,
             avg_latency_signal_recipe,
             throughput_signal_recipe,
+            latency_per_error_signal_recipe,
+            is_requests_positive.alias(
+                "is_requests_positive"
+            ),  # include the condition as a column for transparency
         ]
     )
 
-    LOG.info("Created signal columns: error_rate, avg_latency_ms, throughput")
+    LOG.info(
+        "Created signal columns: error_rate, avg_latency_ms, throughput, latency_per_error_ms"
+    )
 
     # ----------------------------------------------------
     # STEP 3: SELECT THE COLUMNS WE WANT TO SAVE
@@ -211,6 +234,8 @@ def main() -> None:
             "error_rate",
             "avg_latency_ms",
             "throughput",
+            "latency_per_error_ms",
+            "is_requests_positive",
         ]
     )
 

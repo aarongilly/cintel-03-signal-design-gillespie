@@ -1,7 +1,7 @@
 """
 signal_design_case.py - Project script (example).
 
-Author: Denise Case
+Author: Aaron Gillespie
 Date: 2026-03
 
 System Metrics Data
@@ -30,11 +30,11 @@ Questions to Consider
 Paths (relative to repo root)
 
     INPUT FILE: data/system_metrics_case.csv
-    OUTPUT FILE: artifacts/signals_case.csv
+    OUTPUT FILE: artifacts/signals_gillespie.csv
 
 Terminal command to run this file from the root project folder
 
-    uv run python -m cintel.signal_design_case
+    uv run python -m cintel.signal_design_gillespie
 
 OBS:
   Don't edit this file - it should remain a working example.

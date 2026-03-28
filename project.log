@@ -124,3 +124,305 @@
 2026-03-27 21:00:12 | INFO | P3 | Pipeline executed successfully!
 2026-03-27 21:00:12 | INFO | P3 | ========================
 2026-03-27 21:00:12 | INFO | P3 | END main()
+2026-03-27 21:33:37 | INFO | P3 | === RUN START ===
+2026-03-27 21:33:37 | INFO | P3 | project=CINTEL
+2026-03-27 21:33:37 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:33:37 | INFO | P3 | python=3.14.3
+2026-03-27 21:33:37 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:33:37 | INFO | P3 | shell=zsh
+2026-03-27 21:33:37 | INFO | P3 | cwd=.
+2026-03-27 21:33:37 | INFO | P3 | github_actions=False
+2026-03-27 21:33:37 | INFO | P3 | ========================
+2026-03-27 21:33:37 | INFO | P3 | START main()
+2026-03-27 21:33:37 | INFO | P3 | ========================
+2026-03-27 21:33:37 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:33:37 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:33:37 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:33:37 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:33:37 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:33:37 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:35:04 | INFO | P3 | === RUN START ===
+2026-03-27 21:35:04 | INFO | P3 | project=CINTEL
+2026-03-27 21:35:04 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:35:04 | INFO | P3 | python=3.14.3
+2026-03-27 21:35:04 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:35:04 | INFO | P3 | shell=zsh
+2026-03-27 21:35:04 | INFO | P3 | cwd=.
+2026-03-27 21:35:04 | INFO | P3 | github_actions=False
+2026-03-27 21:35:04 | INFO | P3 | ========================
+2026-03-27 21:35:04 | INFO | P3 | START main()
+2026-03-27 21:35:04 | INFO | P3 | ========================
+2026-03-27 21:35:04 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:35:04 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:35:04 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:35:04 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:35:04 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:35:04 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:35:37 | INFO | P3 | === RUN START ===
+2026-03-27 21:35:37 | INFO | P3 | project=CINTEL
+2026-03-27 21:35:37 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:35:37 | INFO | P3 | python=3.14.3
+2026-03-27 21:35:37 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:35:37 | INFO | P3 | shell=zsh
+2026-03-27 21:35:37 | INFO | P3 | cwd=.
+2026-03-27 21:35:37 | INFO | P3 | github_actions=False
+2026-03-27 21:35:37 | INFO | P3 | ========================
+2026-03-27 21:35:37 | INFO | P3 | START main()
+2026-03-27 21:35:37 | INFO | P3 | ========================
+2026-03-27 21:35:37 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:35:37 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:35:37 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:35:37 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:35:37 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:35:37 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:35:45 | INFO | P3 | === RUN START ===
+2026-03-27 21:35:45 | INFO | P3 | project=CINTEL
+2026-03-27 21:35:45 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:35:45 | INFO | P3 | python=3.14.3
+2026-03-27 21:35:45 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:35:45 | INFO | P3 | shell=zsh
+2026-03-27 21:35:45 | INFO | P3 | cwd=.
+2026-03-27 21:35:45 | INFO | P3 | github_actions=False
+2026-03-27 21:35:45 | INFO | P3 | ========================
+2026-03-27 21:35:45 | INFO | P3 | START main()
+2026-03-27 21:35:45 | INFO | P3 | ========================
+2026-03-27 21:35:45 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:35:45 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:35:45 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:35:45 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:35:45 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:35:45 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:38:38 | INFO | P3 | === RUN START ===
+2026-03-27 21:38:38 | INFO | P3 | project=CINTEL
+2026-03-27 21:38:38 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:38:38 | INFO | P3 | python=3.14.3
+2026-03-27 21:38:38 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:38:38 | INFO | P3 | shell=zsh
+2026-03-27 21:38:38 | INFO | P3 | cwd=.
+2026-03-27 21:38:38 | INFO | P3 | github_actions=False
+2026-03-27 21:38:38 | INFO | P3 | ========================
+2026-03-27 21:38:38 | INFO | P3 | START main()
+2026-03-27 21:38:38 | INFO | P3 | ========================
+2026-03-27 21:38:38 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:38:38 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:38:38 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:38:38 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:38:38 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:38:38 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:38:38 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:38:38 | INFO | P3 | Enhanced signals table has 129 rows
+2026-03-27 21:38:38 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:38:38 | INFO | P3 | ========================
+2026-03-27 21:38:38 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:38:38 | INFO | P3 | ========================
+2026-03-27 21:38:38 | INFO | P3 | END main()
+2026-03-27 21:41:54 | INFO | P3 | === RUN START ===
+2026-03-27 21:41:54 | INFO | P3 | project=CINTEL
+2026-03-27 21:41:54 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:41:54 | INFO | P3 | python=3.14.3
+2026-03-27 21:41:54 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:41:54 | INFO | P3 | shell=zsh
+2026-03-27 21:41:54 | INFO | P3 | cwd=.
+2026-03-27 21:41:54 | INFO | P3 | github_actions=False
+2026-03-27 21:41:54 | INFO | P3 | ========================
+2026-03-27 21:41:54 | INFO | P3 | START main()
+2026-03-27 21:41:54 | INFO | P3 | ========================
+2026-03-27 21:41:54 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:41:54 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:41:54 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:41:54 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:41:54 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:41:54 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:41:54 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:41:54 | INFO | P3 | Enhanced signals table has 129 rows
+2026-03-27 21:41:54 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:41:54 | INFO | P3 | ========================
+2026-03-27 21:41:54 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:41:54 | INFO | P3 | ========================
+2026-03-27 21:41:54 | INFO | P3 | END main()
+2026-03-27 21:43:02 | INFO | P3 | === RUN START ===
+2026-03-27 21:43:02 | INFO | P3 | project=CINTEL
+2026-03-27 21:43:02 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:43:02 | INFO | P3 | python=3.14.3
+2026-03-27 21:43:02 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:43:02 | INFO | P3 | shell=zsh
+2026-03-27 21:43:02 | INFO | P3 | cwd=.
+2026-03-27 21:43:02 | INFO | P3 | github_actions=False
+2026-03-27 21:43:02 | INFO | P3 | ========================
+2026-03-27 21:43:02 | INFO | P3 | START main()
+2026-03-27 21:43:02 | INFO | P3 | ========================
+2026-03-27 21:43:02 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:43:02 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:43:02 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:43:02 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:43:02 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:43:02 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:43:02 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:43:02 | INFO | P3 | Enhanced signals table has 129 rows
+2026-03-27 21:43:02 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:43:02 | INFO | P3 | ========================
+2026-03-27 21:43:02 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:43:02 | INFO | P3 | ========================
+2026-03-27 21:43:02 | INFO | P3 | END main()
+2026-03-27 21:43:52 | INFO | P3 | === RUN START ===
+2026-03-27 21:43:52 | INFO | P3 | project=CINTEL
+2026-03-27 21:43:52 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:43:52 | INFO | P3 | python=3.14.3
+2026-03-27 21:43:52 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:43:52 | INFO | P3 | shell=zsh
+2026-03-27 21:43:52 | INFO | P3 | cwd=.
+2026-03-27 21:43:52 | INFO | P3 | github_actions=False
+2026-03-27 21:43:52 | INFO | P3 | ========================
+2026-03-27 21:43:52 | INFO | P3 | START main()
+2026-03-27 21:43:52 | INFO | P3 | ========================
+2026-03-27 21:43:52 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:43:52 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:43:52 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:43:52 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:43:52 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:43:52 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:43:52 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:43:52 | INFO | P3 | Enhanced signals table has 129 rows
+2026-03-27 21:43:52 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:43:52 | INFO | P3 | ========================
+2026-03-27 21:43:52 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:43:52 | INFO | P3 | ========================
+2026-03-27 21:43:52 | INFO | P3 | END main()
+2026-03-27 21:45:09 | INFO | P3 | === RUN START ===
+2026-03-27 21:45:09 | INFO | P3 | project=CINTEL
+2026-03-27 21:45:09 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:45:09 | INFO | P3 | python=3.14.3
+2026-03-27 21:45:09 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:45:09 | INFO | P3 | shell=zsh
+2026-03-27 21:45:09 | INFO | P3 | cwd=.
+2026-03-27 21:45:09 | INFO | P3 | github_actions=False
+2026-03-27 21:45:09 | INFO | P3 | ========================
+2026-03-27 21:45:09 | INFO | P3 | START main()
+2026-03-27 21:45:09 | INFO | P3 | ========================
+2026-03-27 21:45:09 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:45:09 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:45:09 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:45:09 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:45:09 | INFO | P3 | Loaded 129 Data Journal records
+2026-03-27 21:45:09 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:45:09 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:45:09 | INFO | P3 | Enhanced signals table has 129 rows
+2026-03-27 21:45:09 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:45:09 | INFO | P3 | ========================
+2026-03-27 21:45:09 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:45:09 | INFO | P3 | ========================
+2026-03-27 21:45:09 | INFO | P3 | END main()
+2026-03-27 21:45:34 | INFO | P3 | === RUN START ===
+2026-03-27 21:45:34 | INFO | P3 | project=CINTEL
+2026-03-27 21:45:34 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:45:34 | INFO | P3 | python=3.14.3
+2026-03-27 21:45:34 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:45:34 | INFO | P3 | shell=zsh
+2026-03-27 21:45:34 | INFO | P3 | cwd=.
+2026-03-27 21:45:34 | INFO | P3 | github_actions=False
+2026-03-27 21:45:34 | INFO | P3 | ========================
+2026-03-27 21:45:34 | INFO | P3 | START main()
+2026-03-27 21:45:34 | INFO | P3 | ========================
+2026-03-27 21:45:34 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:45:34 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:45:34 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:45:34 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:45:34 | INFO | P3 | Loaded 75 Data Journal records
+2026-03-27 21:45:34 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:45:34 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:45:34 | INFO | P3 | Enhanced signals table has 75 rows
+2026-03-27 21:45:34 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:45:34 | INFO | P3 | ========================
+2026-03-27 21:45:34 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:45:34 | INFO | P3 | ========================
+2026-03-27 21:45:34 | INFO | P3 | END main()
+2026-03-27 21:46:46 | INFO | P3 | === RUN START ===
+2026-03-27 21:46:46 | INFO | P3 | project=CINTEL
+2026-03-27 21:46:46 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:46:46 | INFO | P3 | python=3.14.3
+2026-03-27 21:46:46 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:46:46 | INFO | P3 | shell=zsh
+2026-03-27 21:46:46 | INFO | P3 | cwd=.
+2026-03-27 21:46:46 | INFO | P3 | github_actions=False
+2026-03-27 21:46:46 | INFO | P3 | ========================
+2026-03-27 21:46:46 | INFO | P3 | START main()
+2026-03-27 21:46:46 | INFO | P3 | ========================
+2026-03-27 21:46:46 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:46:46 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:46:46 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:46:46 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:46:46 | INFO | P3 | Loaded 75 Data Journal records
+2026-03-27 21:46:46 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:46:46 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:46:46 | INFO | P3 | Enhanced signals table has 75 rows
+2026-03-27 21:46:46 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:46:46 | INFO | P3 | ========================
+2026-03-27 21:46:46 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:46:46 | INFO | P3 | ========================
+2026-03-27 21:46:46 | INFO | P3 | END main()
+2026-03-27 21:47:53 | INFO | P3 | === RUN START ===
+2026-03-27 21:47:53 | INFO | P3 | project=CINTEL
+2026-03-27 21:47:53 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:47:53 | INFO | P3 | python=3.14.3
+2026-03-27 21:47:53 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:47:53 | INFO | P3 | shell=zsh
+2026-03-27 21:47:53 | INFO | P3 | cwd=.
+2026-03-27 21:47:53 | INFO | P3 | github_actions=False
+2026-03-27 21:47:53 | INFO | P3 | ========================
+2026-03-27 21:47:53 | INFO | P3 | START main()
+2026-03-27 21:47:53 | INFO | P3 | ========================
+2026-03-27 21:47:53 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:47:53 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:47:53 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:47:53 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:47:53 | INFO | P3 | Loaded 75 Data Journal records
+2026-03-27 21:47:53 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:47:53 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, low_bound_media_consumption_events, high_bound_media_consumption_events, low_bound_dining_out_events, high_bound_dining_out_events
+2026-03-27 21:48:02 | INFO | P3 | === RUN START ===
+2026-03-27 21:48:02 | INFO | P3 | project=CINTEL
+2026-03-27 21:48:02 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:48:02 | INFO | P3 | python=3.14.3
+2026-03-27 21:48:02 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:48:02 | INFO | P3 | shell=zsh
+2026-03-27 21:48:02 | INFO | P3 | cwd=.
+2026-03-27 21:48:02 | INFO | P3 | github_actions=False
+2026-03-27 21:48:02 | INFO | P3 | ========================
+2026-03-27 21:48:02 | INFO | P3 | START main()
+2026-03-27 21:48:02 | INFO | P3 | ========================
+2026-03-27 21:48:02 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:48:02 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:48:02 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:48:02 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:48:02 | INFO | P3 | Loaded 75 Data Journal records
+2026-03-27 21:48:02 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:48:02 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, high_bound_media_consumption_events, high_bound_dining_out_events
+2026-03-27 21:48:02 | INFO | P3 | Enhanced signals table has 75 rows
+2026-03-27 21:48:02 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:48:02 | INFO | P3 | ========================
+2026-03-27 21:48:02 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:48:02 | INFO | P3 | ========================
+2026-03-27 21:48:02 | INFO | P3 | END main()
+2026-03-27 21:50:48 | INFO | P3 | === RUN START ===
+2026-03-27 21:50:48 | INFO | P3 | project=CINTEL
+2026-03-27 21:50:48 | INFO | P3 | repo_dir=cintel-03-signal-design-gillespie
+2026-03-27 21:50:48 | INFO | P3 | python=3.14.3
+2026-03-27 21:50:48 | INFO | P3 | os=Darwin 25.3.0
+2026-03-27 21:50:48 | INFO | P3 | shell=zsh
+2026-03-27 21:50:48 | INFO | P3 | cwd=.
+2026-03-27 21:50:48 | INFO | P3 | github_actions=False
+2026-03-27 21:50:48 | INFO | P3 | ========================
+2026-03-27 21:50:48 | INFO | P3 | START main()
+2026-03-27 21:50:48 | INFO | P3 | ========================
+2026-03-27 21:50:48 | INFO | P3 | ROOT_DIR = .
+2026-03-27 21:50:48 | INFO | P3 | DATA_FILE = data/dj_months.csv
+2026-03-27 21:50:48 | INFO | P3 | OUTPUT_FILE = artifacts/signals_dj.csv
+2026-03-27 21:50:48 | INFO | P3 | ARTIFACTS_DIR = artifacts
+2026-03-27 21:50:48 | INFO | P3 | Loaded 75 Data Journal records
+2026-03-27 21:50:48 | INFO | P3 | Designing signals from the raw metrics...
+2026-03-27 21:50:48 | INFO | P3 | Created signal columns: days_in_month, tracking_consistency, total_media_consumption_events, extrapolated_media_signal, extrapolated_dining_out_signal
+2026-03-27 21:50:48 | INFO | P3 | Enhanced signals table has 75 rows
+2026-03-27 21:50:49 | INFO | P3 | Wrote signals file: /Users/aaron/Documents/Git_Repos/GradSchool/44630/cintel-03-signal-design-gillespie/artifacts/signals_dj.csv
+2026-03-27 21:50:49 | INFO | P3 | ========================
+2026-03-27 21:50:49 | INFO | P3 | Pipeline executed successfully!
+2026-03-27 21:50:49 | INFO | P3 | ========================
+2026-03-27 21:50:49 | INFO | P3 | END main()
